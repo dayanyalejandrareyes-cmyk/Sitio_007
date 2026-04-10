@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #098564;
+}
+
+header{
+    background-color: #0befa3;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+}
+header img{
+    width: 150px;
+    height: 150px;
+    margin-right: 10px;
+}
+
+nav{
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+nav li a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+nav li a:hover{
+    background-color: #111; 
+}
+
+main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+main .gallery{
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+main img{
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    padding: 10px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+    
+}
+main img:hover{
+    width: 500px;
+    height: 400px;
+    border-radius: 10px;
+}
+footer {
+    background-color: #25eaa8;
+    color: #fff;
+    padding: 40px;
+    font-family: sans-serif;
+    
+}
+
+.focon {
+    display: flex;
+    justify-content: center; 
+    align-items:center; 
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 30px; 
+}
+
+.columna {
+    flex: 1;
+}
+
+.caja {
+    display: flex;
+    align-items: center; 
+    gap: 15px;           
+    margin-bottom: 10px;
+}
+
+.caja i {
+    font-size: 30px; 
+}
+
+.texto h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.texto p {
+    margin: 5px 0 0 0;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+button {
+    margin-top: 10px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 20px;
+}
